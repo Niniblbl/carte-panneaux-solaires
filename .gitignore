@@ -1,0 +1,6 @@
+# Identifiants locaux
+php/config.php
+
+# Fichiers système
+.DS_Store
+Thumbs.db

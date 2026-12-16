@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carte des installations</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/leaflet.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-left">
+      <img src="../images/logo.png" alt="Logo" id="logo">
+    </div>
+    <nav class="header-nav">
+      <a href="index.html">Accueil</a>
+      <a href="map.html">Carte</a>
+      <a href="recherche.html">Recherche</a>
+      <a href="../back/admin_login.html">Admin</a>
+    </nav>
+  </header>
+  <main class="main-map">
+    <div class="map-layout">
+      <aside class="map-sidebar">
+        <h2>Recherche</h2>
+        <form id="map-selects" autocomplete="off">
+          <div class="form-label">
+            <label for="select-annee-map">Année</label>
+            <select id="select-annee-map" name="annee" autocomplete="off"></select>
+          </div>
+          <div class="form-label">
+            <label for="select-departement-map">Département</label>
+            <select id="select-departement-map" name="departement" autocomplete="off"></select>
+          </div>
+          <button type="button" id="btn-map">Soumettre</button>
+        </form>
+      </aside>
+      <section class="map-content">
+        <h2>Carte des installations :</h2>
+        <div id="map"></div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    Made by Anita and Mael CIR2 2025
+  </footer>
+  <script src="../js/leaflet.js"></script>
+  <script src="../js/map.js"></script>
+</body>
+</html>

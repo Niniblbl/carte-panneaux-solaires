@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maquette Panneaux solaires</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-left">
+      <img src="../images/logo.png" alt="Logo" id="logo">
+    </div>
+    <nav class="header-nav">
+      <a href="index.html">Accueil</a>
+      <a href="map.html">Carte</a>
+      <a href="recherche.html">Recherche</a>
+      <a href="../back/admin_login.html">Admin</a>
+    </nav>
+  </header>
+  <main>
+    <h1>France Sol'Air</h1>
+    <section id="description">
+      <h2>Notre objectif :</h2>
+      France Sol'Air est une plateforme interactive dédiée à la visualisation et à l'analyse des installations de panneaux solaires en France.<br>
+      Explorez la carte pour localiser les installations, effectuez des recherches avancées grâce à de nombreux filtres, et consultez des statistiques détaillées sur le développement du solaire à l’échelle nationale et régionale.
+    </section>
+    <section id="stats-section">
+      <h2>Statistiques clés</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <img src="../images/cloud.png" class="icon" alt="Enregistrements">
+          <div class="stat-value" id="stat-enregistrements-count">100</div>
+          <div class="stat-label">Enregistrements en base</div>
+        </div>
+        <div class="stat-card">
+          <img src="../images/smiley.png" class="icon" alt="Installateurs">
+          <div class="stat-value" id="stat-installateurs-m">100</div>
+          <div class="stat-label">Nombre d'installateurs</div>
+        </div>
+        <div class="stat-card">
+          <img src="../images/sheet.png" class="icon" alt="Marques onduleur">
+          <div class="stat-value" id="stat-marques-m">100</div>
+          <div class="stat-label">Marques d'onduleur</div>
+        </div>
+        <div class="stat-card">
+          <img src="../images/shield.png" class="icon" alt="Marques panneaux">
+          <div class="stat-value" id="stat-panneaux-m">100</div>
+          <div class="stat-label">Marques de panneaux solaires</div>
+        </div>
+      </div>
+    </section>
+    <section class="graphs-section">
+      <h2>Statistiques visuelles</h2>
+      <div class="graphs-grid">
+        <div class="graphs-row">
+          <div class="graph-card">
+            <h3>Installations par année</h3>
+            <canvas id="graph-installations" width="400" height="220"></canvas>
+          </div>
+          <div class="graph-card">
+            <h3>Installations par région</h3>
+            <canvas id="graph-fromage" width="400" height="220"></canvas>
+          </div>
+        </div>
+        <div class="graphs-row graphs-row-center">
+          <div class="graph-card">
+            <h3>Installations par régions et par années</h3>
+            <canvas id="graph-region-annee" width="400" height="220"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </main>
+  <footer>
+    Made by Anita and Mael CIR2 2025
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
